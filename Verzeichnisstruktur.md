@@ -4,14 +4,14 @@ Clonestone
 
 |- Dokumentation (Ort für zusätzliche nicht WIKI relevante Dokumentation, z.B. Gesprächsprotokolle, Lastheft, Pflichtenheft)
 
-   |- Bilder (zusätzliche Bilder für die Dokumentation (z.B. Mockups)
+    |- Bilder (zusätzliche Bilder für die Dokumentation (z.B. Mockups)
 
 |- MTPConestone (Ordner für alle technischen Ressourcen)
 
-   |- Clonestone (Unity Projekt)
+    |- Clonestone (Unity Projekt)
 
-   |- ClonestoneMVC (MVC Webprojekt)
+    |- ClonestoneMVC (MVC Webprojekt)
 
-   |- MTPKonsole (Testanwendung um Git zu üben)
+    |- MTPKonsole (Testanwendung um Git zu üben)
 
-   |- packages (für zusätzliche Libraries)
+    |- packages (für zusätzliche Libraries)
