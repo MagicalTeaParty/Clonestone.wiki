@@ -6,7 +6,7 @@ Clonestone
 
     |- Bilder (zusätzliche Bilder für die Dokumentation (z.B. Mockups)
 
-|- MTPConestone (Ordner für alle technischen Ressourcen)
+|- MTPClonestone (Ordner für alle technischen Ressourcen)
 
     |- Clonestone (Unity Projekt)
 
