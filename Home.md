@@ -2,5 +2,4 @@
 
 ##Inhaltsverzeichnis
 
-[Verzeichnisstruktur](https://github.com/MagicalTeaParty/Clonestone/wiki/Verzeichnisstruktur)
-[Verzeichnisstruktur Wikilink](Verzeichnisstruktur)
+[Verzeichnisstruktur](https://github.com/MagicalTeaParty/Clonestone/wiki/Verzeichnisstruktur) oder [Verzeichnisstruktur Wikilink](Verzeichnisstruktur)
