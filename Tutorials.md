@@ -16,4 +16,4 @@ Lösung
 
 ## Unity mittels Github
 
- siehe [http://forum.unity3d.com/threads/unity-and-git.141420/](http://forum.unity3d.com/threads/unity-and-git.141420/) oder [http://stackoverflow.com/questions/21573405/how-to-prepare-a-unity-project-for-git](http://stackoverflow.com/questions/21573405/how-to-prepare-a-unity-project-for-git)
+ siehe [http://forum.unity3d.com/threads/unity-and-git.141420/](http://forum.unity3d.com/threads/unity-and-git.141420/) oder [http://stackoverflow.com/questions/21573405/how-to-prepare-a-unity-project-for-git](http://stackoverflow.com/questions/21573405/how-to-prepare-a-unity-project-for-git) oder [http://blog.hfarazm.com/git-for-unity-create-projects/](http://blog.hfarazm.com/git-for-unity-create-projects/)
