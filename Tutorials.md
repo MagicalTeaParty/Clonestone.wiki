@@ -13,3 +13,7 @@ Lösung
 2. Kontroliere diese Einstellung mittels: git config --global --get http.proxy, bzw. git config --global --get https.proxy
 
 3. Nun kann das Projekt über Github Desktop geclont werden oder mittels: git clone https://github.com/REPO.git
+
+## Unity mittels Github
+
+ siehe [http://forum.unity3d.com/threads/unity-and-git.141420/](http://forum.unity3d.com/threads/unity-and-git.141420/) oder [http://stackoverflow.com/questions/21573405/how-to-prepare-a-unity-project-for-git](http://stackoverflow.com/questions/21573405/how-to-prepare-a-unity-project-for-git)
