@@ -14,6 +14,16 @@ Lösung
 
 3. Nun kann das Projekt über Github Desktop geclont werden oder mittels: git clone https://github.com/REPO.git
 
-## Unity mittels Github
+## Unity für Github einrichten
 
  siehe [http://forum.unity3d.com/threads/unity-and-git.141420/](http://forum.unity3d.com/threads/unity-and-git.141420/) oder [http://stackoverflow.com/questions/21573405/how-to-prepare-a-unity-project-for-git](http://stackoverflow.com/questions/21573405/how-to-prepare-a-unity-project-for-git) oder [http://blog.hfarazm.com/git-for-unity-create-projects/](http://blog.hfarazm.com/git-for-unity-create-projects/)
+
+## [TortoiseGit](https://tortoisegit.org/) für Windows
+
+Um im Windows-Explorer bequem Konflikte lösen zu können:
+
+1. Gehe zu der Datei mit dem Konflikt
+2. RK->auf die Datei -> TortoiseGit -> Edit-Conflict
+3. Springe von Konflikt zu Konflikt und bestimme die richtige Zeile
+4. Speichere und markiere die Datei aus konfliktfrei
+5. Commite den Merge und Sync mit dem Server
