@@ -27,3 +27,5 @@ Um im Windows-Explorer bequem Konflikte lösen zu können:
 3. Springe von Konflikt zu Konflikt und bestimme die richtige Zeile
 4. Speichere und markiere die Datei aus konfliktfrei
 5. Commite den Merge und Sync mit dem Server
+
+Anmerkung - Einrichten beim 1. Mal von git.exe unter Windows 10 ist die unter C:\Users\<username>\AppData\Local\GitHub\PortableGit_<numbersandletters>\cmd\git.exe zu finden
