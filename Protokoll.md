@@ -108,7 +108,9 @@ Webseite, Serveranbindung, Login, Stats können in seinem Unterricht gemacht wer
 ### 
 Freitag 26.8.2016 AW: BF,SM,CC,LP,MH,FT AT:JS  Thema: Planung MTP Sprints 
 ***
+
 Sprint1:
+
 * Spieler muss sich registrieren können
 * Kartendatenbank
 * Statistiken
@@ -118,7 +120,9 @@ Sprint1:
 * Karten haben Leben und Angriffspunkte, kosten Mana
 * Logik funktioniert über DB und Buisness Logic
 * Hauptmenu
-Sprint 2
+
+Sprint 2:
+
 * Charakter ==Karte
 * Mulligan
 * Installer für Win und Android
