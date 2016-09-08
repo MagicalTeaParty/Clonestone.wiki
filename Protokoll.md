@@ -6,6 +6,7 @@ Abstimmung
 * Spieleboard wie Hearthstone .. Kopie beschlossen
 
 Graphische Darstellung des Projekts:
+
 https://drive.google.com/open?id=0Bz3D6OxmtbPsaDU3NHRmamh3bk0
 
 ### 
@@ -16,7 +17,7 @@ Folgende Punkte wurden beschlossen. Werden in chronologischer Reihenfolge erledi
 News
 Redaktionssystem für 
 * Tutorial
-* Gallerie
+* Galerie
 
 Table mit Image und URL
 Server Status:
@@ -42,6 +43,7 @@ Donnerstag 1.9.2016 AW:BF,SM,CC,LP,MH,FT AT:WO  Thema:Vorbereitung Verkaufsgespr
 SCRUMWORKSHOP
 ****
 PICS:
+
 https://drive.google.com/open?id=0Bwsaoo8uGe3oRFJzLWU0bnVvbkE
 https://drive.google.com/open?id=0Bwsaoo8uGe3oN05XVVpJMWFuZHM
 https://drive.google.com/open?id=0Bwsaoo8uGe3oejUxZEhnQ3l4dGs
