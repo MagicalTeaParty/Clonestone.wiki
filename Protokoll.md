@@ -31,6 +31,9 @@ Login
 * Useradmin
 * Deckbuilder
 
+Pintingers Tafel:
+
+https://drive.google.com/open?id=0Bz3D6OxmtbPsaGpPallTc0dQS0U
 ***
 ### 
 Freitag 2.9.2016 AW:AB,SM,CC,LP,FT AT:KL  Thema:Gruppen-Vorbereitung von Themen
