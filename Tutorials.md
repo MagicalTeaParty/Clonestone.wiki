@@ -31,15 +31,20 @@ Um im Windows-Explorer bequem Konflikte lösen zu können:
 Anmerkung - Einrichten beim 1. Mal von git.exe unter Windows 10 ist die unter C:\Users\<username>\AppData\Local\GitHub\PortableGit_<numbersandletters>\cmd\git.exe zu finden
 
 
-# Brauchbare Youtubetutorials:
+## Brauchbare Youtubetutorials:
+
+Tolles Blackjack in 14 Tutorials:
+
 https://www.youtube.com/watch?v=FxH8FoddkVY
 
-https://www.youtube.com/watch?v=mzkXnfgfMys#t=22.810308
+Trading Card Game:
 
 https://www.youtube.com/watch?v=6Sf9o9px_Xk
 
+Tolles Trading Card Game Tutorial mit Hintergrundwissen:
+
 https://www.youtube.com/watch?v=SYBFCefCe1w&list=PLrcAVRJNEYcRG0cUQdzqOxBv6W2NitPVI&index=5
 
-https://www.youtube.com/watch?v=kGjgFN-vNNo
+3d MENÜ mit Effekten, sehr gut verwendbar!!!:
 
 https://www.youtube.com/watch?v=QxRAIjXdfFU
