@@ -1,4 +1,4 @@
- Thema Planung: MTP Sprints Sprint1:
+ Thema Planung: MTP Sprints Sprint1:Freitag 26.8.2016 AW: BF,SM,CC,LP,MH,FT AT:JS  Thema: Planung MTP Sprints Sprint1:
 Sprint1:
 * Spieler muss sich registrieren können
 * Kartendatenbank
