@@ -4,6 +4,7 @@ Donnerstag 8.9.2016 AW:BF,SM,CC,LP,FT AT:JS  Thema:Verschiedenes
 Abstimmung 
 * Verify- Testung wird immer von einer anderen Gruppe übernommen
 * Spieleboard wie Hearthstone .. Kopie beschlossen
+
 ![Graphische Darstellung des Projektes](https://drive.google.com/open?id=0Bz3D6OxmtbPsaDU3NHRmamh3bk0)
 
 ### 
