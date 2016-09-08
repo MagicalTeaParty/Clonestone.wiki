@@ -1,3 +1,4 @@
+***
 ### 
 Donnerstag 8.9.2016 AW:BF,SM,CC,LP,FT AT:JS  Thema:Verschiedenes 
 ***
@@ -9,6 +10,7 @@ Graphische Darstellung des Projekts:
 
 https://drive.google.com/open?id=0Bz3D6OxmtbPsaDU3NHRmamh3bk0
 
+***
 ### 
 Montag 5.9.2016 AW:BF,SM,CC,LP,FT AT:PI  Thema:Planung WEB 
 ***
@@ -29,6 +31,7 @@ Login
 * Useradmin
 * Deckbuilder
 
+***
 ### 
 Freitag 2.9.2016 AW:AB,SM,CC,LP,FT AT:KL  Thema:Gruppen-Vorbereitung von Themen
 ***
@@ -37,6 +40,7 @@ Recherche:
 * Gruppe B: SM, AB wie kann man auf Unity speichern
 * Gruppe C: TF,LP Multiplayer Network
 
+***
 ### 
 Donnerstag 1.9.2016 AW:BF,SM,CC,LP,MH,FT AT:WO  Thema:Vorbereitung Verkaufsgespräch 
 ***
@@ -83,6 +87,7 @@ Erweiterbares
 Kein Support 
 * für Endkunden
 
+***
 ### 
 Mittwoch 31.8.2016 AW: BF,SM,CC,LP,MH,FT AT:KN  Thema:Webserver 
 ***
@@ -94,9 +99,26 @@ Aufgaben:
 * IIS(Rolle)
 * Active Directory/Domäne
 * Images einbinden in Domäne
+
 MAD HATTER 192.168.121.3
+
 WHITE RABBIT: 192.168.121.1
 
+***
+### 
+Montag 30.8.2016 AW:BF,SM,CC,LP,FT AT:PI  Thema:MOCKUPS Erstellen
+***
+Mockups, Pics:
+https://drive.google.com/file/d/0Bwsaoo8uGe3oaGdhQ2l2Qkt6SDA/view?usp=sharing
+https://drive.google.com/open?id=0Bwsaoo8uGe3oWUp3dFBDU0E3TFE
+https://drive.google.com/open?id=0Bwsaoo8uGe3oTEtJcDZhVHQwcU0
+https://drive.google.com/open?id=0Bwsaoo8uGe3oYVVkOFNrRlFQdTg
+https://drive.google.com/open?id=0Bwsaoo8uGe3odmotMEY0S1ZPLVU
+https://drive.google.com/open?id=0Bwsaoo8uGe3oNFllYW9nNGdPLVU
+https://drive.google.com/open?id=0Bwsaoo8uGe3ob1V1Mk9TWUZJbEk
+https://drive.google.com/open?id=0Bwsaoo8uGe3oQ2dxVmVINXlyWnc
+https://drive.google.com/open?id=0Bwsaoo8uGe3oNzh0ZzFrRTNKaW8
+***
 ### 
 Montag  29.8.2016 AW: BF,CC,LP,MH,FT AT:KL  Thema: Planung MTP Mockup
 ***
@@ -105,6 +127,7 @@ Besprechung:
 * Herrn Pintinger am Nachmittag ins Boot gebracht
 Webseite, Serveranbindung, Login, Stats können in seinem Unterricht gemacht werden
 
+***
 ### 
 Freitag 26.8.2016 AW: BF,SM,CC,LP,MH,FT AT:JS  Thema: Planung MTP Sprints 
 ***
