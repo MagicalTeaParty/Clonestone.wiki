@@ -1,4 +1,63 @@
- Thema Planung: MTP Sprints Sprint1:Freitag 26.8.2016 AW: BF,SM,CC,LP,MH,FT AT:JS  Thema: Planung MTP Sprints Sprint1:
+### 
+Donnerstag 1.9.2016 AW:BF,SM,CC,LP,MH,FT AT:WO  Thema:Vorbereitung Verkaufsgespräch 
+***
+* Preis zurückhalten
+* Pauschalpreis!
+* Gesprächsprotokoll führen
+* Gewinnbeteiligung
+* Wartungsvertrag anbieten
+
+
+Verkaufsgespräch Herr Hager: 
+
+Matching-Algorithmus 
+* laut Vorplanung
+Registrierung
+* auf der Homepage, herunterladen, install, login gilt für beide
+Sprache
+* momentan nur Englisch, Ausbau bei späteren Zeitpunkt gerne
+Hosting 
+* der Webseite durch MTP-MTPServer
+Erweiterungen und IngameShop
+* später angedacht
+Kreaturen 
+* nur ablegbar ohne Zaubersprüche
+Ausbaufähige Helden 
+* als Karten
+KI 
+* später implementieren
+Deckgröße 
+* 30 Karten, nicht mehr als 2 gleiche pro Spiel
+Erweiterbares
+* Basisprojekt
+Kein Support 
+* für Endkunden
+
+### 
+Mittwoch 31.8.2016 AW: BF,SM,CC,LP,MH,FT AT:KN  Thema:Webserver 
+***
+Besprechung: 2 Möglichkeiten
+* Webserver virtuell und  später Webserver. Abgestimmt
+Aufgaben:
+* Webserver Betriebssystem 2007 aufsetzen
+* Framework 4.0
+* IIS(Rolle)
+* Active Directory/Domäne
+* Images einbinden in Domäne
+MAD HATTER 192.168.121.3
+WHITE RABBIT: 192.168.121.1
+
+### 
+Montag  29.8.2016 AW: BF,CC,LP,MH,FT AT:KL  Thema: Planung MTP Mockup
+***
+Besprechung:
+* Registrieren  und Ranking auf der Webseite
+* Herrn Pintinger am Nachmittag ins Boot gebracht
+Webseite, Serveranbindung, Login, Stats können in seinem Unterricht gemacht werden
+
+### 
+Freitag 26.8.2016 AW: BF,SM,CC,LP,MH,FT AT:JS  Thema: Planung MTP Sprints 
+***
 Sprint1:
 * Spieler muss sich registrieren können
 * Kartendatenbank
@@ -14,3 +73,18 @@ Sprint 2
 * Mulligan
 * Installer für Win und Android
 * Karten haben Fähigkeiten
+TODO:
+Pintinger kontaktieren, vermitteln wegen
+
+* Mvc login
+* Download Link
+* Exe client
+* Win loss Statistik
+* Webseite
+Hager kontaktieren wegen
+* Kundengespräch- Termin
+* Anmerkung für Pflichtenheft: Bilder die verwendet werden sind von Hager Group zur Verfügung gestellt
+* Prototype aus Papier herstellen
+  FT hat sich zur Verfügung gestellt dies am WE zu organisieren
+
+
