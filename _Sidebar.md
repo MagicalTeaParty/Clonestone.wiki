@@ -1,1 +1,0 @@
-Wos is des fia a schaß?!
