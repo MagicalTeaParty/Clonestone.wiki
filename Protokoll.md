@@ -1,4 +1,40 @@
 ### 
+Donnerstag 8.9.2016 AW:BF,SM,CC,LP,FT AT:JS  Thema:Verschiedenes 
+***
+Abstimmung 
+* Verify- Testung wird immer von einer anderen Gruppe übernommen
+* Spieleboard wie Hearthstone .. Kopie beschlossen
+
+
+### 
+Montag 5.9.2016 AW:BF,SM,CC,LP,FT AT:PI  Thema:Planung WEB 
+***
+Folgende Punkte wurden beschlossen. Werden in chronologischer Reihenfolge erledigt
+
+News
+Redaktionssystem für 
+* Tutorial
+* Gallerie
+
+Table mit Image und URL
+Server Status:
+* Ping oder mit Testlogin
+Login
+* Mit Usersystem
+* Data
+* Gruppen
+* Useradmin
+* Deckbuilder
+
+### 
+Freitag 2.9.2016 AW:AB,SM,CC,LP,FT AT:KL  Thema:Gruppen-Vorbereitung von Themen
+***
+Recherche:
+Gruppe A: MH, CC Audio, Versendung von Skripten
+Gruppe B: SM, AB wie kann man auf Unity speichern
+Gruppe C: TF,LP Multiplayer Network
+
+### 
 Donnerstag 1.9.2016 AW:BF,SM,CC,LP,MH,FT AT:WO  Thema:Vorbereitung Verkaufsgespräch 
 ***
 * Preis zurückhalten
