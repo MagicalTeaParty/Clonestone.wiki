@@ -52,3 +52,40 @@ https://www.youtube.com/watch?v=QxRAIjXdfFU
 Drag and Drop Tutorial:
 
 https://www.youtube.com/watch?v=bMuYUOIAdnc
+
+***
+KLOIBERS LINKS:
+***
+Quelle Unit3D
+GIT
+
+*	https://github.com/github/gitignore/blob/master/Unity.gitignore
+*	http://forum.unity3d.com/threads/unity-and-git.141420/
+*	http://docs.unity3d.com/Manual/ExternalVersionControlSystemSupport.html
+
+Multiplayer Networking Tutorials
+
+*	https://unity3d.com/learn/tutorials/topics/multiplayer-networking
+
+Multiple Resolutions
+
+*	https://docs.unity3d.com/Manual/HOWTO-UIMultiResolution.html
+
+*	https://docs.unity3d.com/Manual/script-CanvasScaler.html
+
+Texturen Skalieren
+
+*	http://wiki.unity3d.com/index.php/TextureScale
+	
+Unity3D Forum
+
+Auflösungsunabhängige GUI
+
+*	http://answers.unity3d.com/questions/169056/bulletproof-way-to-do-resolution-independant-gui-s.html
+
+Fertige Produkte
+
+Multiplayer Photon
+
+*	https://www.photonengine.com/en/PUN
+
