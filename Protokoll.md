@@ -15,6 +15,7 @@ https://drive.google.com/open?id=0Bz3D6OxmtbPsaDU3NHRmamh3bk0
 Mittwoch 7.9.2016 AW:BF,SM,CC,LP,FT AT:HI  Thema:Anbote 
 ***
 erstellte Anbote:
+
 https://drive.google.com/open?id=0Bz3D6OxmtbPsaXJCVFZkU0pXSVk
 
 https://drive.google.com/open?id=0Bz3D6OxmtbPsOWU2UlVZYVZUUGM
