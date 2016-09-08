@@ -5,7 +5,8 @@ Abstimmung
 * Verify- Testung wird immer von einer anderen Gruppe übernommen
 * Spieleboard wie Hearthstone .. Kopie beschlossen
 
-(https://drive.google.com/open?id=0Bz3D6OxmtbPsaDU3NHRmamh3bk0)
+Graphische Darstellung des Projekts:
+https://drive.google.com/open?id=0Bz3D6OxmtbPsaDU3NHRmamh3bk0
 
 ### 
 Montag 5.9.2016 AW:BF,SM,CC,LP,FT AT:PI  Thema:Planung WEB 
@@ -38,6 +39,16 @@ Recherche:
 ### 
 Donnerstag 1.9.2016 AW:BF,SM,CC,LP,MH,FT AT:WO  Thema:Vorbereitung Verkaufsgespräch 
 ***
+SCRUMWORKSHOP
+****
+PICS:
+https://drive.google.com/open?id=0Bwsaoo8uGe3oRFJzLWU0bnVvbkE
+https://drive.google.com/open?id=0Bwsaoo8uGe3oN05XVVpJMWFuZHM
+https://drive.google.com/open?id=0Bwsaoo8uGe3oejUxZEhnQ3l4dGs
+https://drive.google.com/open?id=0Bwsaoo8uGe3odmotb0JJakdzYXM
+
+Besprechung Verkaufsgespräch
+
 * Preis zurückhalten
 * Pauschalpreis!
 * Gesprächsprotokoll führen
