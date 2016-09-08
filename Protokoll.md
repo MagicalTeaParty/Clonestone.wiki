@@ -106,6 +106,16 @@ Mittwoch 31.8.2016 AW: BF,SM,CC,LP,MH,FT AT:KN  Thema:Webserver
 ***
 Besprechung: 2 Möglichkeiten
 * Webserver virtuell und  später Webserver. Abgestimmt
+VORPLANUNG
+*	Wahl des Domänennamens
+*	Planung des Einsatzzwecks
+*	Dokumentation der Einstellung
+*	Entwerfen der Stategie
+*	Entwurf Schemata
+*	Verzeichnisstruktur mit Domainen
+*	Entwerfen der Standorttopologie
+*	Entwerfen der Infrastruktur
+
 Aufgaben:
 * Webserver Betriebssystem 2007 aufsetzen
 * Framework 4.0
