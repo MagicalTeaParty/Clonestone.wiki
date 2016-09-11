@@ -3,7 +3,7 @@
 Freitag 9.9.2016 AW:BF,SM,CC,LP,FT AT:JS  Thema:Verschiedenes /Datenbank
 ***
 
-Datenbank, ERSTENDWURF:
+Datenbank, ERSTENTWURF:
 
 https://drive.google.com/open?id=0Bz3D6OxmtbPsaTB2NGo0XzBJV2s
 
