@@ -2,9 +2,6 @@
 ### 
 Freitag 9.9.2016 AW:BF,SM,CC,LP,FT AT:JS  Thema:Verschiedenes /Datenbank
 ***
-Frage: Spielboard gleich wie Unity.. beschlossen.
-
-Frage: Verify Testung von einer anderen Gruppe als Erstellergruppe.. beschlossen
 
 Datenbank, ERSTENDWURF:
 
