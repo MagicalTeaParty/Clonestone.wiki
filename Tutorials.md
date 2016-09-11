@@ -33,6 +33,10 @@ Anmerkung - Einrichten beim 1. Mal von git.exe unter Windows 10 ist die unter C:
 
 ## Brauchbare Youtubetutorials:
 
+***
+Toms LINKS:
+***
+
 Tolles Blackjack in 14 Tutorials:
 
 https://www.youtube.com/watch?v=FxH8FoddkVY
@@ -52,6 +56,22 @@ https://www.youtube.com/watch?v=QxRAIjXdfFU
 Drag and Drop Tutorial:
 
 https://www.youtube.com/watch?v=bMuYUOIAdnc
+
+***
+Pfeiffers LINKS:
+***
+Ein Hearthstone Clone:
+
+http://forum.ragezone.com/f857/unity-3d-hearthstone-clone-1034061/
+
+Hearthstone Clone in C#/Unity.. 
+
+https://github.com/exmex/HS_Multilang
+
+Matchmaking Tutorial:
+
+https://m.reddit.com/r/gamedev/comments/1vw21r/tutorial_multiplayer_matchmaking/
+
 
 ***
 KLOIBERS LINKS:
