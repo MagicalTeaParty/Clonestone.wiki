@@ -1,5 +1,28 @@
 ***
 ### 
+Freitag 9.9.2016 AW:BF,SM,CC,LP,FT AT:JS  Thema:Verschiedenes /Datenbank
+***
+Frage: Spielboard gleich wie Unity.. beschlossen.
+
+Frage: Verify Testung von einer anderen Gruppe als Erstellergruppe.. beschlossen
+
+Datenbank, ERSTENDWURF:
+
+https://drive.google.com/open?id=0Bz3D6OxmtbPsaTB2NGo0XzBJV2s
+
+https://drive.google.com/open?id=0Bz3D6OxmtbPsY2hRZnBpdm16RGM
+
+https://drive.google.com/open?id=0Bz3D6OxmtbPsOUUzaEdLd2ppNmc
+
+https://drive.google.com/open?id=0Bz3D6OxmtbPsbzVudzlrajRZV0k
+
+https://drive.google.com/open?id=0Bz3D6OxmtbPscUdLUTlaaGdGS1E
+
+https://drive.google.com/open?id=0Bz3D6OxmtbPsUFJyQ0RQdGI0S2M
+
+https://drive.google.com/open?id=0Bz3D6OxmtbPsRHNJVDJyeUpHZkE
+***
+### 
 Donnerstag 8.9.2016 AW:BF,SM,CC,LP,FT AT:JS  Thema:Verschiedenes 
 ***
 Abstimmung 
