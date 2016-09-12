@@ -61,16 +61,13 @@ https://www.youtube.com/watch?v=bMuYUOIAdnc
 Pfeiffers LINKS:
 ***
 
-Registration and Login Tutorial:
+* Registration and Login Tutorial:
 http://forum.unity3d.com/threads/login-and-registration-system.120030/
-
-Ein Hearthstone Clone:
+* Ein Hearthstone Clone:
 http://forum.ragezone.com/f857/unity-3d-hearthstone-clone-1034061/
-
-Hearthstone Clone in C#/Unity.. 
+* Hearthstone Clone in C#/Unity.. 
 https://github.com/exmex/HS_Multilang
-
-Matchmaking Tutorial:
+* Matchmaking Tutorial:
 https://m.reddit.com/r/gamedev/comments/1vw21r/tutorial_multiplayer_matchmaking/
 
 
