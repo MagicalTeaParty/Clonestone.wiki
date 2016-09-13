@@ -6,6 +6,8 @@ http://docs.unity3d.com/Manual/UNetSetup.html
 Ein Player ist der Server, der sog. "LocalClient", die anderen Players sind die sog. "RemoteClient[s]".
 http://docs.unity3d.com/Manual/UNetConcepts.html?_ga=1.10153717.1185790591.1473666644
 
+***
+
 # Matchmaking
 
 https://docs.unity3d.com/ScriptReference/Networking.Match.NetworkMatch.html
@@ -13,6 +15,8 @@ https://docs.unity3d.com/ScriptReference/Networking.Match.NetworkMatch.html
 ## Internet Services von Unity: Der Relay Server
 
 https://docs.unity3d.com/Manual/UNetInternetServicesOverview.html
+
+***
 
 # Tutorial
 
