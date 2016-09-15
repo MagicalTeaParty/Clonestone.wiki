@@ -4,6 +4,9 @@
 ### 
 Donnerstag 15.9.2016 AW:BF,SM,CC,LP,FT,MH AT:JS  Thema:Verschiedenes /Datenbank
 ***
+NEWS:
+20.10, 21.10, 27.10, 28.10 ist der DO Unterricht statt im AKT RAUM in einer der putzigen Klassenräume
+zusätzlich fällt FR. Jungwirth am 20.10 aus wegen FACHKRAFTPrüfungen 
 
 Entscheidungen:
 
