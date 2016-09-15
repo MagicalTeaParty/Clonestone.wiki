@@ -1,3 +1,38 @@
+
+
+***
+### 
+Donnerstag 15.9.2016 AW:BF,SM,CC,LP,FT,MH AT:JS  Thema:Verschiedenes /Datenbank
+***
+
+Entscheidungen:
+
+Admin darf alles -> Editor eine beschränkte Rolle auf News
+
+Script und DBSprache in Englisch
+
+neue Rollen: GUEST; ADMIN; EDITOR; USER
+
+Liste von Usern und Matchmaking wird von Unity gemacht und nicht von der DB
+
+Während des Spiels keine Kommunikation mit DB notwendig
+
+Fähigkeiten werden aussen vor gelassen -> Sprint 2
+
+Entwurf der Tabellen 2.0:
+
+https://drive.google.com/open?id=0Bz3D6OxmtbPscUdLUTlaaGdGS1E
+
+https://drive.google.com/open?id=0Bz3D6OxmtbPsUFJyQ0RQdGI0S2M
+
+LEOS ausgearbeite Testtabellen
+
+https://drive.google.com/open?id=1fcpR9nCYQNiU8S27saSP42NmVCioWmDAg5V_w1Me1rk
+
+
+
+
+
 ***
 ### 
 Freitag 9.9.2016 AW:BF,SM,CC,LP,FT AT:JS  Thema:Verschiedenes /Datenbank
