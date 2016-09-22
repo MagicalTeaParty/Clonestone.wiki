@@ -95,6 +95,10 @@ Texturen Skalieren
 
 *	http://wiki.unity3d.com/index.php/TextureScale
 	
+Visual Studio Debugging
+
+* [debugging-unity-games-visual-studio](https://unity3d.com/learn/tutorials/topics/scripting/debugging-unity-games-visual-studio)
+
 Unity3D Forum
 
 Auflösungsunabhängige GUI
