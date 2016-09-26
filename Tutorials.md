@@ -34,7 +34,7 @@ Anmerkung - Einrichten beim 1. Mal von git.exe unter Windows 10 ist die unter C:
 ## Brauchbare Youtubetutorials:
 
 ***
-Toms LINKS:
+### Toms LINKS:
 ***
 
 Tolles Blackjack in 14 Tutorials:
@@ -58,7 +58,7 @@ Drag and Drop Tutorial:
 https://www.youtube.com/watch?v=bMuYUOIAdnc
 
 ***
-Pfeiffers LINKS:
+### Pfeiffers LINKS:
 ***
 
 * Registration and Login Tutorial:
@@ -72,7 +72,7 @@ https://m.reddit.com/r/gamedev/comments/1vw21r/tutorial_multiplayer_matchmaking/
 
 
 ***
-KLOIBERS LINKS:
+### KLOIBERS LINKS:
 ***
 Quelle Unit3D
 GIT
@@ -98,6 +98,7 @@ Texturen Skalieren
 Visual Studio Debugging
 
 * [debugging-unity-games-visual-studio](https://unity3d.com/learn/tutorials/topics/scripting/debugging-unity-games-visual-studio)
+* [Visual Studio 2015 Tools for Unity](https://visualstudiogallery.msdn.microsoft.com/8d26236e-4a64-4d64-8486-7df95156aba9)
 
 Unity3D Forum
 
