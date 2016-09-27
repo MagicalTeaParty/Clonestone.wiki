@@ -74,41 +74,42 @@ https://m.reddit.com/r/gamedev/comments/1vw21r/tutorial_multiplayer_matchmaking/
 ***
 ### KLOIBERS LINKS:
 ***
-Quelle Unit3D
-GIT
+
+#### GIT
 
 *	https://github.com/github/gitignore/blob/master/Unity.gitignore
 *	http://forum.unity3d.com/threads/unity-and-git.141420/
 *	http://docs.unity3d.com/Manual/ExternalVersionControlSystemSupport.html
 
-Multiplayer Networking Tutorials
+#### Multiplayer Networking Tutorials
 
 *	https://unity3d.com/learn/tutorials/topics/multiplayer-networking
 
-Multiple Resolutions
+#### Multiple Resolutions
 
 *	https://docs.unity3d.com/Manual/HOWTO-UIMultiResolution.html
-
 *	https://docs.unity3d.com/Manual/script-CanvasScaler.html
 
-Texturen Skalieren
+#### Texturen Skalieren
 
 *	http://wiki.unity3d.com/index.php/TextureScale
 	
-Visual Studio Debugging
+#### Visual Studio Debugging
 
 * [debugging-unity-games-visual-studio](https://unity3d.com/learn/tutorials/topics/scripting/debugging-unity-games-visual-studio)
 * [Visual Studio 2015 Tools for Unity](https://visualstudiogallery.msdn.microsoft.com/8d26236e-4a64-4d64-8486-7df95156aba9)
 
-Unity3D Forum
-
-Auflösungsunabhängige GUI
+#### Auflösungsunabhängige GUI
 
 *	http://answers.unity3d.com/questions/169056/bulletproof-way-to-do-resolution-independant-gui-s.html
 
-Fertige Produkte
+#### Fertige Produkte
 
-Multiplayer Photon
+#### Multiplayer Photon
 
 *	https://www.photonengine.com/en/PUN
 
+#### OAuth
+
+* [Fitbit, OAuth2, Unity and a Month of Cursing](http://technicalartistry.blogspot.co.at/2015/07/oauth2-unity-and-month-of-cursing.html?m=1)
+* [Fitbit, Unity, OAuth 2 and NATIVE browser...and about a week of cursing.](http://technicalartistry.blogspot.co.at/2016/01/fitbit-unity-oauth-2-and-native.html)
