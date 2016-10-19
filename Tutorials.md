@@ -1,6 +1,6 @@
 # Tutorials für Konfigurationen
 
-## Github im ITCC Netz
+## Github im ITCCN Netz
 
 Problem: Github Desktop benötigt den Proxyeintrag des ITCC-Netzes
 
@@ -8,7 +8,7 @@ Quelle: [http://stackoverflow.com/questions/783811/getting-git-to-work-with-a-pr
 
 Lösung
 
-1. Lege den Proxy für HTTP und HTTPS folgend fest: git config --global http.proxy http://proxy.itcc.local:8080, bzw. git config --global https.proxy https://proxy.itcc.local:8080
+1. Lege den Proxy für HTTP und HTTPS folgend fest: git config --global http.proxy http://10.0.254.240:8080, bzw. git config --global https.proxy https://10.0.254.240:8080
 
 2. Kontroliere diese Einstellung mittels: git config --global --get http.proxy, bzw. git config --global --get https.proxy
 
