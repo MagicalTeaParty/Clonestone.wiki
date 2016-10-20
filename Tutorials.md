@@ -83,6 +83,7 @@ https://m.reddit.com/r/gamedev/comments/1vw21r/tutorial_multiplayer_matchmaking/
 
 #### Multiplayer Networking Tutorials
 
+*       http://www.gamasutra.com/blogs/ChristianArellano/20150922/254218/UNET_Unity_5_Networking_Tutorial_Part_1_of_3__Introducing_the_HLAPI.php
 *	https://unity3d.com/learn/tutorials/topics/multiplayer-networking
 
 #### Multiple Resolutions
