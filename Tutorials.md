@@ -120,7 +120,6 @@ https://m.reddit.com/r/gamedev/comments/1vw21r/tutorial_multiplayer_matchmaking/
 
 * https://github.com/sarah-j-smith/trelloburn
 
-#### Trello BurndownChart
 
 * #### UDEMY Tutorial
 
