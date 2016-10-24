@@ -119,3 +119,9 @@ https://m.reddit.com/r/gamedev/comments/1vw21r/tutorial_multiplayer_matchmaking/
 #### Trello BurndownChart
 
 * https://github.com/sarah-j-smith/trelloburn
+
+#### Trello BurndownChart
+
+* #### UDEMY Tutorial
+
+* https://www.udemy.com/learn-to-code-trading-card-game-battle-system-with-unity-3d/
