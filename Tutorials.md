@@ -69,7 +69,7 @@ http://forum.ragezone.com/f857/unity-3d-hearthstone-clone-1034061/
 https://github.com/exmex/HS_Multilang
 * Matchmaking Tutorial:
 https://m.reddit.com/r/gamedev/comments/1vw21r/tutorial_multiplayer_matchmaking/
-
+* MVC auf Unity-Projekte anwenden: https://www.toptal.com/unity-unity3d/unity-with-mvc-how-to-level-up-your-game-development
 
 ***
 ### KLOIBERS LINKS:
