@@ -128,3 +128,4 @@ https://m.reddit.com/r/gamedev/comments/1vw21r/tutorial_multiplayer_matchmaking/
 #### Website Deployment
 
 * [Setup Error Pages für IIS uns MVC, Error 404, 500,...](http://benfoster.io/blog/aspnet-mvc-custom-error-pages)
+* [Error Pages MVC mittels RouteConfig](http://stackoverflow.com/questions/310580/how-can-i-make-a-catch-all-route-to-handle-404-page-not-found-queries-for-asp)
